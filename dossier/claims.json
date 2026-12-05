@@ -1,0 +1,35 @@
+{
+  "schema": "ecopunk.model-completion-claims/v1",
+  "catalogue_version": "2026-10-25",
+  "work_packet": "POIESIS-WP-VEH-01",
+  "subject_id": "urn:qualia:design:rover-field-utility-4wd:rev1",
+  "did": "did:q42:design:rover_field_utility_4wd",
+  "title": "Australian Field Utility & Ecological Survey 4WD Rover",
+  "provenance": "Extracted & upgraded from C:/github/poiesis/game-demo/crates/rolling-commons-shell/src/{vehicles.rs,vehicle_cabins.rs,vehicle_exterior.rs,vehicle_animation.rs} (rig 4wd) and the Community Grounds 4WD utility rover illustration.",
+  "reported_status": "incomplete",
+  "targets": {
+    "film": {
+      "status": "incomplete",
+      "evidence": "dist/rover-field-utility-4wd-pbr.10d"
+    },
+    "open_world_game": {
+      "status": "incomplete",
+      "evidence": "dist/rover-field-utility-4wd.10d"
+    },
+    "cartoon": {
+      "status": "incomplete",
+      "evidence": "dist/rover-field-utility-4wd.10d"
+    }
+  },
+  "animation_clips_authored": [
+    "all_terrain_wheel_roll_and_suspension_articulation",
+    "ackermann_front_steering_sweep",
+    "hood_and_expedition_case_service_access",
+    "bullbar_winch_and_headlight_beam"
+  ],
+  "technical_verification": "dist/verify-outputs.json",
+  "human_review": "not_performed",
+  "open_obligations": [
+    "CAT-001..CAT-193 full 193-row catalogue deliverable enumeration and human visual acceptance review remain open."
+  ]
+}

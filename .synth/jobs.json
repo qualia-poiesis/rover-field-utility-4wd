@@ -1,0 +1,10 @@
+{
+  "jobs": [
+    {
+      "id": "compile-rover-field-utility-4wd",
+      "kind": "compile",
+      "source": "source/rover-field-utility-4wd.vibe",
+      "out": "dist/rover-field-utility-4wd.hmc"
+    }
+  ]
+}

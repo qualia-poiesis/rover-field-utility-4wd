@@ -1,0 +1,6 @@
+target/
+*.tmp
+*.log
+.synth/secrets.json
+__pycache__/
+*.pyc

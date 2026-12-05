@@ -1,0 +1,13 @@
+@prefix sh:   <http://www.w3.org/ns/shacl#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix made: <urn:qualia:made:> .
+@prefix design: <urn:qualia:design:rover-field-utility-4wd:> .
+
+design:ArtefactShape a sh:NodeShape ;
+    sh:targetNode design:rev1 ;
+    sh:property [ sh:path made:lengthM ; sh:minCount 1 ; sh:datatype xsd:decimal ] ;
+    sh:property [ sh:path made:widthM ; sh:minCount 1 ; sh:datatype xsd:decimal ] ;
+    sh:property [ sh:path made:heightM ; sh:minCount 1 ; sh:datatype xsd:decimal ] ;
+    sh:property [ sh:path made:curbMassKg ; sh:minCount 1 ; sh:datatype xsd:decimal ] ;
+    sh:property [ sh:path made:hasComponent ; sh:minCount 3 ] ;
+    sh:property [ sh:path made:hasPort ; sh:minCount 1 ] .

@@ -1,0 +1,21 @@
+# Australian Field Utility & Ecological Survey 4WD Rover — DCAT Distribution Manifest
+@prefix dct:    <http://purl.org/dc/terms/> .
+@prefix dcat:   <http://www.w3.org/ns/dcat#> .
+@prefix owl:    <http://www.w3.org/2002/07/owl#> .
+@prefix design: <urn:qualia:design:rover-field-utility-4wd:> .
+@prefix member: <urn:qualia:member:rover-field-utility-4wd:> .
+
+design:rev1 a dcat:Dataset ;
+    owl:sameAs <did:q42:design:rover_field_utility_4wd> ;
+    dct:title "Australian Field Utility & Ecological Survey 4WD Rover Hypermedia Dataset"@en ;
+    dct:publisher <https://github.com/qualia-poiesis> ;
+    dcat:landingPage <https://github.com/qualia-poiesis/rover-field-utility-4wd> ;
+    dcat:distribution member:hmc , member:manifold10d , member:pbr10d , member:materialM64 , member:fieldEmf , member:artefactQ42 , member:indexQ42 .
+
+member:hmc a dcat:Distribution ; dcat:downloadURL <dist/rover-field-utility-4wd.hmc> ; dct:format "application/vnd.qualia.hmc" .
+member:manifold10d a dcat:Distribution ; dcat:downloadURL <dist/rover-field-utility-4wd.10d> ; dct:format "application/vnd.qualia.10d" .
+member:pbr10d a dcat:Distribution ; dcat:downloadURL <dist/rover-field-utility-4wd-pbr.10d> ; dct:format "application/vnd.qualia.10d" .
+member:materialM64 a dcat:Distribution ; dcat:downloadURL <dist/rover-field-utility-4wd-material.m64> ; dct:format "application/vnd.qualia.m64" .
+member:fieldEmf a dcat:Distribution ; dcat:downloadURL <dist/rover-field-utility-4wd-field.emf> ; dct:format "application/vnd.qualia.emf" .
+member:artefactQ42 a dcat:Distribution ; dcat:downloadURL <dist/artefact.q42> ; dct:format "application/vnd.qualia.q42" .
+member:indexQ42 a dcat:Distribution ; dcat:downloadURL <dist/index.q42> ; dct:format "application/vnd.qualia.q42" .
